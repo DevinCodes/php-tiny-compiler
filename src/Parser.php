@@ -19,7 +19,7 @@ class Parser
         ];
 
         while ($this->current < \count($this->tokens)) {
-            $tree['body'][] = $this->walk();
+            $tree['bod'][] = $this->walk();
         }
 
         return $tree;
